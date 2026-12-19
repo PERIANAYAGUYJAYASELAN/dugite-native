@@ -27,7 +27,7 @@
     "@types/semver": "^6.0.0",
     "@types/yaml": "^1.9.7",
     "@types/yargs": "^13.0.3",
-    "glob": "^7.1.6",
+    "glob": "^14.0.6",
     "node-fetch": "^2.6.7",
     "prettier": "^2.1.2",
     "semver": "^6.1.1",
